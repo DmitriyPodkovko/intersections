@@ -1,0 +1,7 @@
+[general]
+name=TemporalTrail
+description=Temporal navigation with trails
+author=D P
+version=1.0
+qgisMinimumVersion=3.10
+category=Plugins

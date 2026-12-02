@@ -1,0 +1,9 @@
+[general]
+name=TemporalNavigator
+description=Step through time and view appearing/disappearing points and intersections
+version=1.0
+qgisMinimumVersion=3.0
+author=Dmitriy Podkovko
+
+[python]
+class_factory=classFactory
